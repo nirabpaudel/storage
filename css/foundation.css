@@ -134,23 +134,40 @@ html {
     src: url(https://assets.brevo.com/font/Roboto/Latin/bold/normal/3ef7cf158f310cf752d5ad08cd0e7e60.woff2) format("woff2"), url(https://assets.brevo.com/font/Roboto/Latin/bold/normal/ece3a1d82f18b60bcce0211725c476aa.woff) format("woff")
   }
 
+  :where(.sib-form-message-panel) {
+    display: none;
+  }
+
+  :where(.sib-form-message-panel .sib-notification__icon) {
+    width: 20px;
+    height: 20px;
+  }
+
+
   #sib-container input:-ms-input-placeholder {
+    font-family: Helvetica, sans-serif;
     text-align: left;
-    font-family: "Helvetica", sans-serif;
     color: #c0ccda;
   }
 
   #sib-container input::placeholder {
+    font-family: Helvetica, sans-serif;
     text-align: left;
-    font-family: "Helvetica", sans-serif;
     color: #c0ccda;
   }
 
   #sib-container textarea::placeholder {
+    font-family: Helvetica, sans-serif;
     text-align: left;
-    font-family: "Helvetica", sans-serif;
     color: #c0ccda;
   }
+
+
+  #sib-container a {
+    text-decoration: underline;
+    color: #2BB2FC;
+  }
+
 
 @media screen and (max-width: 625px) { .fr { display: none; } }
 @media screen and (min-width: 626px) { .bw { display: none; } }
